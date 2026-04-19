@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Domestic Animals Fullscreen</title>
+    <style>
+        /* Eliminamos margenes por defecto para usar toda la pantalla */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+            background: linear-gradient(180deg, #e0f2fe 0%, #bae6fd 100%);
+            height: 100vh; /* Ocupa el 100% del alto de la ventana */
+            width: 100vw;  /* Ocupa el 100% del ancho de la ventana */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden; /* Evita scroll innecesario */
+        }
+
+        .container {
+            width: 95%;   /* Deja un pequeño margen de seguridad a los lados */
+            height: 90%;  /* Aprovecha casi todo el alto */
+            max-width: 1200px; /* Limite para que no se estire demasiado en monitores gigantes */
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 8px solid #38bdf8;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around; /* Distribuye el contenido uniformemente */
+            text-align: center;
+        }
+
+        h2 {
+            color: #0369a1;
+            font-size: clamp(2rem, 5vw, 3.5rem); /* Tamaño adaptable */
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .text-content {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 20px;
+        }
+
+        p {
+            font-size: clamp(1.2rem, 3vw, 2rem); /* El texto crece según la pantalla */
+            line-height: 1.6;
+            color: #334155;
+            margin-bottom: 20px;
+        }
+
+        /* Colores destacados */
+        .dog { color: #92400e; font-weight: bold; }
+        .cat { color: #b91c1c; font-weight: bold; }
+        .bird { color: #1d4ed8; font-weight: bold; }
+        .fish { color: #0891b2; font-weight: bold; }
+
+        .audio-bar {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 100px;
+            border: 3px solid #cbd5e1;
+            margin-top: 20px;
+        }
+
+        audio {
+            width: 80%;
+            height: 50px;
+        }
+
+        /* Estrellas decorativas en las esquinas */
+        .decor {
+            position: absolute;
+            font-size: 3rem;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>🐾 Domestic Animals 🐾</h2>
+
+        <div class="text-content">
+            <p>
+                Domestic animals are very special, and they can do many things. For example, a 
+                <span class="dog">dog</span> can run fast and play with people. 
+                A <span class="cat">cat</span> can climb trees and catch small animals, 
+                but it can’t bark like a dog.
+            </p>
+
+            <p>
+                A <span class="bird">bird</span> can sing beautiful songs, 
+                but it can’t swim like a <span class="fish">fish</span>. 
+                A fish can swim in water, but it can’t walk on land. 
+            </p>
+
+            <p>
+                These animals are our friends, and they can make us happy, 
+                but they can’t do everything we do. ✨
+            </p>
+        </div>
+
+        <div class="audio-bar">
+            <audio controls>
+                <source src="audio/audio.mp3" type="audio/mpeg">
+                Tu navegador no soporta el audio.
+            </audio>
+        </div>
+    </div>
+</body>
+
+</html>
